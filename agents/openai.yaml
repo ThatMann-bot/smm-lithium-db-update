@@ -1,0 +1,4 @@
+﻿interface:
+  display_name: "SMM锂电数据库更新"
+  short_description: "更新西部电新SMM锂电产业链价格数据库"
+  default_prompt: "Use $smm-lithium-db-update to update the SMM lithium battery price database."
